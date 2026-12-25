@@ -1,0 +1,10 @@
+(A) S 4-free mod 55: True
+(B) interior-hit property of R4: True
+(C) tips have last digit in R4: True; deletions in K\{0}: True; deletions prefix-free: True
+(D) box condition, 848 tips, 292 deleted cones:
+  box [0, 35799411]: |K ∪ E(X)| = 585908, |E(U)| = 1657, unhit progressions through tips: 0  [4s]
+(sanity) all 4-APs inside B ∩ [0, 400000] (24244 elements): 0
+H(K+1)   in [4.439753369254540648667, 4.439753369254540648667]
+net gain in [0.001731208716621745247258, 0.001731208716621745247258]
+H(B+1)   in [4.441484577971162393914, 4.441484577971162393914]   width 0.0
+ALL CHECKS PASSED

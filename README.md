@@ -43,6 +43,15 @@ Each one:
 
 `check_cones.py` also runs a theory-free brute force over B ∩ [0, 400 000]. A negative control (deleting almost no cones) makes it report 710 progressions. The output of a run is in [verify/output.txt](verify/output.txt). `independent_check.py` uses cruder elementary bounds for the sum, so its enclosure is wider, [4.44148211, 4.44148611], but still above the previous record.
 
+## Search code
+[search/e169_cone_surgery.py](search/e169_cone_surgery.py) holds the tip scan (carry-digit DFS), the covering model, the integer programme (scipy/HiGHS) and the local search that produced the set. It also has a third verifier, `verify`, which encloses the sum with mpmath interval arithmetic:
+
+```
+python search/e169_cone_surgery.py verify data/X.txt data/U.txt
+```
+
+It reports H(B+1) ∈ [4.441484577971162393914 ± 1e-21] (output in [verify/output_search_verify.txt](verify/output_search_verify.txt)).
+
 ## Integrity
 SHA-256 sums of the data are in [SHA256SUMS](SHA256SUMS).
 
