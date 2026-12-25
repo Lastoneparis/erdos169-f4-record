@@ -1,0 +1,14 @@
+(A) True  (B) True  (C) tips end in R: True  deletions in K: True  prefix-free: True
+(D) box [0,35799411]: |B∩box| = 584251, progressions found = 0  [13s]
+sanity: all 4-APs in B∩[0,400000] (24244 elements) = 0
+H(K+1) ∈ [4.4397533692220, 4.4397533692752]   (Walker 4.4397533692545)
+added cones ∈ [0.0045346510116,0.0045346510117], deleted cones ∈ [0.0028034422948,0.0028034422952]
+H(B+1) ∈ [4.441484577938, 4.441484577992]   previous record 4.441121944348
+
+modular checks (A), (B): ok
+list checks (C): ok  (848 tips, 292 deleted cones)
+box condition (D) on [0, 35799411]: unhit progressions = 0; |B ∩ box| = 584251   [10s]
+H(K+1)  in [4.4397509239000768740701, 4.4397548799500449285834]
+gain    in [0.0017311901887775119660, 0.0017312257533042972991]
+H(B+1)  in [4.4414821140888543860362, 4.4414861057033492258826]   [13s]
+ALL CHECKS PASSED
