@@ -1,10 +1,12 @@
-# Erdős Problem #169, k = 4: a new lower bound f(4) > 4.4414845779
+# Erdős Problem #169, k = 4: new lower bounds f(4) > 4.4414845779 and f(4) > 4.4416705599
 
 f(k) is the supremum of Σ_{n∈A} 1/n over sets A of positive integers that contain no k-term arithmetic progression ([erdosproblems.com/169](https://www.erdosproblems.com/169)).
 
 This repository gives an explicit set A ⊂ ℕ with **no 4-term arithmetic progression** and
 
 **Σ_{n∈A} 1/n ∈ [4.441484577938, 4.441484577992]**, hence **f(4) > 4.4414845779.**
+
+**Update (25 Dec 2026, later the same day):** a second, independent construction, made of single-integer additions and removals on Walker's set, gives **f(4) > 4.4416705599**. See [single_edits/](single_edits/README.md).
 
 ## Previous bounds for f(4)
 
@@ -14,7 +16,8 @@ This repository gives an explicit set A ⊂ ℕ with **no 4-term arithmetic prog
 | 4.441002 | S. Bendkule, 13-cone surgery (Dec 2026) |
 | 4.441075 | [toomasb/erdos-169-records](https://github.com/toomasb/erdos-169-records) (Dec 2026) |
 | 4.441121944348 | [rolottr/erdos-169-four-ap-reciprocals](https://github.com/rolottr/erdos-169-four-ap-reciprocals) (Lean 4, 21 Dec 2026) |
-| **4.4414845779** | **this repository (25 Dec 2026)** |
+| **4.4414845779** | **this repository, cone set (25 Dec 2026)** |
+| **4.4416705599** | **this repository, single-edit set, [single_edits/](single_edits/README.md) (25 Dec 2026)** |
 
 ## The set
 The set is A = B + 1 with B = (K ∪ E(X)) \ E(U):

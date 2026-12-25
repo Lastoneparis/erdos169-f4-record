@@ -1,0 +1,10 @@
+|F|=64537 max=999973417  |Rem|=22654  F∩A=∅, Rem⊂A
+|F|=64537 max=999973417  |Rem|=22654  F∩A=∅, Rem⊂A
+|F|=64537 max=999973417  |Rem|=22654  F∩A=∅, Rem⊂A
+|F|=64537 max=999973417  |Rem|=22654  F∩A=∅, Rem⊂A
+|F|=64537 max=999973417  |Rem|=22654  F∩A=∅, Rem⊂A
+one F-term case: 27016 progressions with 3 terms in A, NOT blocked by Rem = 0, infinite families = 0  [8s]
+bitmap of E up to 3999893678: 20462388 elements [2s]
+two-or-more F-terms case: progressions found = 0  [46s]
+finite cases tested 1307, disagreements 0 | flagged infinite 297 (incomplete 64)   [selftest_automaton.py, run 25 Dec 2026]
+sum: 1/F = 0.0048640453780467, 1/Rem = 0.0029468546841087; H(A) in [4.439753369222, 4.4397533692752] (verify/check_cones.py) => H(E) in [4.441670559916, 4.441670559969]
