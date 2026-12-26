@@ -10,6 +10,8 @@ This repository gives an explicit set A ⊂ ℕ with **no 4-term arithmetic prog
 
 **Update (26 Dec 2026), k = 3:** f(3) ≥ 3.02550335, up from 3.02527. It is built on toomasb's set, and most of the gain is a sharper evaluation and continuation of that construction. See [k3/](k3/README.md).
 
+**Lean 4 proofs (26 Dec 2026):** both are machine-checked, with only the standard axioms. **f(3) > 3.0254574** ([lean_k3/](lean_k3/README.md)), built on toomasb's set. **f(4) > 4.441192619** ([lean_k4/](lean_k4/MODIFICATIONS.md)), using rolottr's Lean engine (Apache-2.0) with our data; it is above rolottr's Lean-verified 4.441121944348.
+
 ## Previous bounds for f(4)
 
 | Bound | Source |
