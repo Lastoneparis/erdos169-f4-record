@@ -8,6 +8,8 @@ This repository gives an explicit set A ⊂ ℕ with **no 4-term arithmetic prog
 
 **Update (25 Dec 2026, later the same day):** a second, independent construction, made of single-integer additions and removals on Walker's set, gives **f(4) > 4.4416705599**. See [single_edits/](single_edits/README.md).
 
+**Update (26 Dec 2026), k = 3:** f(3) ≥ 3.02550335, up from 3.02527. It is built on toomasb's set, and most of the gain is a sharper evaluation and continuation of that construction. See [k3/](k3/README.md).
+
 ## Previous bounds for f(4)
 
 | Bound | Source |
